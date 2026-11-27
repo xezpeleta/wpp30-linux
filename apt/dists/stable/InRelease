@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: wpp30-linux
+Label: wpp30-linux
+Suite: stable
+Codename: stable
+Architectures: amd64 arm64 armhf i386 riscv64
+Components: main
+Description: Yealink WPP30 BYOD on Linux (unofficial)
+Date: Fri, 27 Nov 2026 21:01:03 GMT
+SHA256:
+ a32becfd088d9b82a89661f31d7aaab21c09fc326e9c35f07fe6cae559ee8df2 2785 main/binary-amd64/Packages
+ 4f3602218fc5c39eee6b7888b22f533e8d34d7f46aee05bc76ff4d19a01eba63 1211 main/binary-amd64/Packages.gz
+ a32becfd088d9b82a89661f31d7aaab21c09fc326e9c35f07fe6cae559ee8df2 2785 main/binary-arm64/Packages
+ 4f3602218fc5c39eee6b7888b22f533e8d34d7f46aee05bc76ff4d19a01eba63 1211 main/binary-arm64/Packages.gz
+ a32becfd088d9b82a89661f31d7aaab21c09fc326e9c35f07fe6cae559ee8df2 2785 main/binary-armhf/Packages
+ 4f3602218fc5c39eee6b7888b22f533e8d34d7f46aee05bc76ff4d19a01eba63 1211 main/binary-armhf/Packages.gz
+ a32becfd088d9b82a89661f31d7aaab21c09fc326e9c35f07fe6cae559ee8df2 2785 main/binary-i386/Packages
+ 4f3602218fc5c39eee6b7888b22f533e8d34d7f46aee05bc76ff4d19a01eba63 1211 main/binary-i386/Packages.gz
+ a32becfd088d9b82a89661f31d7aaab21c09fc326e9c35f07fe6cae559ee8df2 2785 main/binary-riscv64/Packages
+ 4f3602218fc5c39eee6b7888b22f533e8d34d7f46aee05bc76ff4d19a01eba63 1211 main/binary-riscv64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEXTNVIk2g2LVZyb/lMEXUAsuxoCoFAmsJ748ACgkQMEXUAsux
+oCqV3A/+MfenejQQ7wzfzzPrXzpBrKUD9WOVKvS0kY/AGKxaagD7gm67B9nAIz8g
+sXZw8DqWjCg/zz4v96IiHRI5HQB5CzIdAIXx2eZp3xNELb7o53gnnqYuGebMRYb+
+xh4flnvLiPEkY52tFIAOgEpt2dv7tSUdcOMB6KrHf5vNm5RzLhEu4lAouJPqBaCK
+wfDSnN1LJSrLCgO4oBVae1hzeg43W8p0kVWG4eXInyyR7kD99UDXIohh1K8MBCDa
+jfKRHtBtXCoJBjn8WL//0CLgKbk+UC+qL0SWiaieu72xv1Ku97kVXDTegyppEwFv
+CSGc0Mxlsp/x7kRAz6KLqTJzCQ/eR+I1h84kKjV1Bw0UxlxDiWYeFwQzS1vnJPCS
+63ye5JGVXsCrDhJNl/MTCgmJ+LTo+qCAgBsWI4Wwq13VfJJ2h7CpqaRGaLhykbpp
+GT7jm+IHngqks2RAaztBgf0+TZ+huoZiQbtY5Tfq/EYR6nADgvgK5tV3gMCT++tP
+lv0B5hQqbUNwDkUTRpHsOg1dfzjc2y0REIHrDb3t+hrMIGcAoJOZt3QpaMBqKqK6
+gGxUhAgnYb7uOov2tLiF+sxDmLGW9kH4AjpOVhg8YJ99OBEAIQqgRd5V2+f3hb23
+A1wJ58D0JfZA7y65445A701Hhks8nS7jdlGdVDsM3lo2OhZgJCM=
+=x/g/
+-----END PGP SIGNATURE-----

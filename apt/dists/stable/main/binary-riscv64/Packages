@@ -1,0 +1,68 @@
+Package: wpp30-byod
+Version: 1.0.0
+Architecture: all
+Maintainer: Xabi Ezpeleta <xezpeleta@gmail.com>
+Depends: python3, udev
+Conflicts: yealink-wpp30-byod
+Replaces: yealink-wpp30-byod
+Filename: pool/main/wpp30-byod_1.0.0_all.deb
+Size: 4848
+MD5sum: a0b6bc64897c4aace73fb2e0d6180f3a
+SHA1: ba4d39511077a4de866c076bbf340e7b4a7ebf51
+SHA256: 971eb4c77cd63c052360343f24c26f880c9ed8048a5b89846a6392f9a81004ca
+Section: utils
+Priority: optional
+Description: BYOD camera, microphone and speaker for the Yealink WPP30 pod
+ The Yealink WPP30 wireless presentation pod only exposes the meeting-room
+ camera, microphone and speaker as standard USB devices to hosts that read
+ its Microsoft OS 2.0 descriptor before configuring it, as Windows does.
+ This package installs a udev rule and a small helper that send that
+ read-only request, so the room devices show up as an ordinary webcam and
+ sound card. Screen sharing over DisplayPort is not affected.
+ .
+ Not affiliated with or endorsed by Yealink.
+
+Package: wpp30-indicator
+Version: 1.0.0
+Architecture: all
+Maintainer: Xabi Ezpeleta <xezpeleta@gmail.com>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, gir1.2-ayatanaappindicator3-0.1, wpp30-tools (>= 1.0.0)
+Conflicts: yealink-wpp30-indicator
+Replaces: yealink-wpp30-indicator
+Filename: pool/main/wpp30-indicator_1.0.0_all.deb
+Size: 7258
+MD5sum: b90876407aaea36fd6353c38c2f2bc8d
+SHA1: f3740b2ead75653c0e48c98dbbdc096cfb9dca05
+SHA256: aa2bbc65b3934ebeadb1eafa3a5c46b30864976458694cc715bc2be4c456370b
+Section: utils
+Priority: optional
+Description: Tray icon for the Yealink WPP30 pod
+ Shows a tray icon while a Yealink WPP30 pod is connected: switch between
+ BYOD (room camera, microphone and speaker) and screen casting, see which
+ room and room device the pod is paired with, and choose whether BYOD
+ starts when the pod is plugged in. Starts automatically at login.
+ .
+ Not affiliated with or endorsed by Yealink.
+
+Package: wpp30-tools
+Version: 1.0.0
+Architecture: all
+Maintainer: Xabi Ezpeleta <xezpeleta@gmail.com>
+Depends: python3, udev, polkitd | policykit-1, wpp30-byod (>= 1.0.0)
+Conflicts: yealink-wpp30-tools
+Replaces: yealink-wpp30-tools
+Filename: pool/main/wpp30-tools_1.0.0_all.deb
+Size: 7330
+MD5sum: 36d3e6c0624f8990e3eba65c6cc86731
+SHA1: 6ab2d74368b7cf2bf44d8b0f120d5583c75a914a
+SHA256: e96dc1df137a65d69de7ea62c5dae74c7eaa67ae960b9b8f38ed34fb8a5ad92e
+Section: utils
+Priority: optional
+Description: Status, room information and mode control for the Yealink WPP30 pod
+ Provides wpp30ctl, a command-line tool for the Yealink WPP30 wireless
+ presentation pod: show whether the pod is in BYOD or casting mode, read
+ room and pod details from the pod, and switch between BYOD (room camera,
+ microphone and speaker) and plain screen casting.
+ .
+ Not affiliated with or endorsed by Yealink.
+

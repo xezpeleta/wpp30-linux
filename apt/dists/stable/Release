@@ -1,0 +1,19 @@
+Origin: wpp30-linux
+Label: wpp30-linux
+Suite: stable
+Codename: stable
+Architectures: amd64 arm64 armhf i386 riscv64
+Components: main
+Description: Yealink WPP30 BYOD on Linux (unofficial)
+Date: Fri, 27 Nov 2026 21:01:03 GMT
+SHA256:
+ a32becfd088d9b82a89661f31d7aaab21c09fc326e9c35f07fe6cae559ee8df2 2785 main/binary-amd64/Packages
+ 4f3602218fc5c39eee6b7888b22f533e8d34d7f46aee05bc76ff4d19a01eba63 1211 main/binary-amd64/Packages.gz
+ a32becfd088d9b82a89661f31d7aaab21c09fc326e9c35f07fe6cae559ee8df2 2785 main/binary-arm64/Packages
+ 4f3602218fc5c39eee6b7888b22f533e8d34d7f46aee05bc76ff4d19a01eba63 1211 main/binary-arm64/Packages.gz
+ a32becfd088d9b82a89661f31d7aaab21c09fc326e9c35f07fe6cae559ee8df2 2785 main/binary-armhf/Packages
+ 4f3602218fc5c39eee6b7888b22f533e8d34d7f46aee05bc76ff4d19a01eba63 1211 main/binary-armhf/Packages.gz
+ a32becfd088d9b82a89661f31d7aaab21c09fc326e9c35f07fe6cae559ee8df2 2785 main/binary-i386/Packages
+ 4f3602218fc5c39eee6b7888b22f533e8d34d7f46aee05bc76ff4d19a01eba63 1211 main/binary-i386/Packages.gz
+ a32becfd088d9b82a89661f31d7aaab21c09fc326e9c35f07fe6cae559ee8df2 2785 main/binary-riscv64/Packages
+ 4f3602218fc5c39eee6b7888b22f533e8d34d7f46aee05bc76ff4d19a01eba63 1211 main/binary-riscv64/Packages.gz
